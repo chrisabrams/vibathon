@@ -1,0 +1,23 @@
+{
+  "agentDirectory": ".claude/agents",
+  "defaultAgent": null,
+  "projectContext": {
+    "name": "Vibathon",
+    "description": "Hackathon starter for Science + Civ hackathon",
+    "stack": [
+      "Vite",
+      "TypeScript",
+      "React",
+      "Zod",
+      "Zustand",
+      "tRPC",
+      "TanStack Query",
+      "TanStack Router",
+      "TanStack Form",
+      "Tailwind CSS",
+      "ShadCN UI",
+      "Radix UI",
+      "Lucide React"
+    ]
+  }
+}
